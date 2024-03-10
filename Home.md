@@ -2,14 +2,14 @@
 
 ## English Content
 ### Collaboration Manual
-[Collaboration Manual](./docs_en/Collaboration_Manual.md)
+[Collaboration Manual](https://github.com/Bili-Sakura/GPT4DST/wiki/Collaboration_Manual)
 
 ### Project Schedule
-[Project Schedule](./docs_en/Project_Schedule.md)
+[Project Schedule](https://github.com/Bili-Sakura/GPT4DST/wiki/Project_Schedule)
 
 ## Chinese Content
 ### 项目协作手册
-[项目协作手册](./docs_cn/项目协作手册.md)
+[项目协作手册](https://github.com/Bili-Sakura/GPT4DST/wiki/项目协作手册)
 
 ### 项目完整方案
-[项目完整方案](./docs_cn/项目完整方案.md)
+[项目完整方案](https://github.com/Bili-Sakura/GPT4DST/wiki/项目完整方案）
