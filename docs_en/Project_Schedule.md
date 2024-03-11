@@ -1,6 +1,6 @@
 > This document was generated with the assistance of OpenAI GPT-4, for reference [link](https://chat.openai.com/).
 # GPT4DST Complete Project Plan
-![BG](../../assets/DSTBG_1.png )
+![BG](https://github.com/Bili-Sakura/GPT4DST/raw/main/assets/DSTBG_1.png)
 ## Project Overview
 <!-- ![BG](../assets/logo_1.jpg) -->
 ### Background
