@@ -13,13 +13,13 @@ marp: true
 
 > GitHub: <https://github.com/holmeswww/spring>
 
-![SPRING: Studying the Paper and Reasoning to Play Games](./assets/SPRING/Arvix.png)
+![SPRING: Studying the Paper and Reasoning to Play Games](https://github.com/Bili-Sakura/GPT4DST/raw/main/githubwiki/assets/SPRING/Arvix.png)
 
 ---
 
 ## Overview of `SPRING`
 
-![Overview](./assets/SPRING/Figure1.png)
+![Overview](https://github.com/Bili-Sakura/GPT4DST/raw/main/githubwiki/assets/SPRING/Figure1.png)
 
 ---
 
@@ -63,25 +63,25 @@ Open-world survival games: Minecraft ([Fan et al., 2022](https://arxiv.org/abs/2
 
 ### Studying the paper: Context from LATEX source
 
-![Figure2](./assets/SPRING/Figure2.png)
+![Figure2](https://github.com/Bili-Sakura/GPT4DST/raw/main/githubwiki/assets/SPRING/Figure2.png)
 
 ---
 
 ## Method: Reasoning
 
-![Figure3](./assets/SPRING/Figure3.png)
+![Figure3](https://github.com/Bili-Sakura/GPT4DST/raw/main/githubwiki/assets/SPRING/Figure3.png)
 
 ---
 
 ## Results and Evaluation: RL Baseline
 
-![Table2](./assets/SPRING/Table2.png)
+![Table2](https://github.com/Bili-Sakura/GPT4DST/raw/main/githubwiki/assets/SPRING/Table2.png)
 
 ---
 
 ## Results and Evaluation: Overall Results
 
-![Figure4](./assets/SPRING/Figure4.png)
+![Figure4](https://github.com/Bili-Sakura/GPT4DST/raw/main/githubwiki/assets/SPRING/Figure4.png)
 
 ---
 
