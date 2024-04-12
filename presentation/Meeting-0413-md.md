@@ -27,7 +27,7 @@ marp: true
 
 ### Background
 
-Open-world survival games: Minecraft ([Fan et al., 2022](https://arxiv.org/abs/2206.08853)) and Crafter ([Hafner, 2021]((https://arxiv.org/abs/2109.06780)))
+Open-world survival games: Minecraft ([Fan et al., 2022](https://arxiv.org/abs/2206.08853)) and Crafter ([Hafner, 2021](https://arxiv.org/abs/2109.06780))
 
 ### Challenges
 
@@ -40,7 +40,7 @@ Open-world survival games: Minecraft ([Fan et al., 2022](https://arxiv.org/abs/2
 
 ## Introduction
 
-> Reinforcement learning (RL) has been the go-to approach for game-based problems, with numerous successes in games like Go ([Silver et al., 2017]((https://www.nature.com/articles/nature24270))), robotics ([Fu et al., 2020;](https://arxiv.org/abs/2004.07219) [Hafner et al., 2023](https://arxiv.org/abs/2301.04104)) and various video games ([Vinyals et al., 2019;](https://www.nature.com/articles/s41586-019-1724-z)) ([Schrittwieser et al., 2020;](https://www.nature.com/articles/s41586-020-03051-4) [Badia et al., 2020;](https://arxiv.org/abs/2003.13350)[Hafner et al., 2023](https://arxiv.org/abs/2301.04104)).
+> Reinforcement learning (RL) has been the go-to approach for game-based problems, with numerous successes in games like Go ([Silver et al., 2017](https://www.nature.com/articles/nature24270)), robotics ([Fu et al., 2020;](https://arxiv.org/abs/2004.07219) [Hafner et al., 2023](https://arxiv.org/abs/2301.04104)) and various video games ([Vinyals et al., 2019;](https://www.nature.com/articles/s41586-019-1724-z)) ([Schrittwieser et al., 2020;](https://www.nature.com/articles/s41586-020-03051-4) [Badia et al., 2020;](https://arxiv.org/abs/2003.13350)[Hafner et al., 2023](https://arxiv.org/abs/2301.04104)).
 
 **Limitation of RL: high sample complexity & incompatibility with prior knowledge**
 
