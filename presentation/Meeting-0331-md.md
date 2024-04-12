@@ -25,7 +25,7 @@ marp: true
 
 > Ref: [【Paper】K2: A Foundation Language Model for Geoscience Knowledge Understanding and Utilization](https://arxiv.org/abs/2306.05064)
 
-![Overview](./assets/K2.png)
+![Overview](https://github.com/Bili-Sakura/GPT4DST/raw/main/assets/K2.png)
 
 **Two Steps of Constructing K2:**
 Fine-Tuning(right) | Further Pretraining(left)
@@ -60,7 +60,7 @@ CONCLUSION
 
 ### MODEL ADAPTION WITH RAG
 
-![RAG](./assets/RAG%20compared%20with%20other%20model%20optimization%20methods.png)
+![RAG](https://github.com/Bili-Sakura/GPT4DST/raw/main/assets/RAG%20compared%20with%20other%20model%20optimization%20methods.png)
 
 ---
 
@@ -73,4 +73,4 @@ CONCLUSION
 - Survey and practise on more RAG techniques(@If @Xinle)
 - Deployment project with FastAPI(@Alan)
 
-![demo](./assets/drawio_demo.png)
+![demo](https://github.com/Bili-Sakura/GPT4DST/raw/main/assets/drawio_demo.png)
