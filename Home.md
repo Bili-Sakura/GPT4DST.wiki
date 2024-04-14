@@ -16,7 +16,7 @@
 - Project Architecture of GPT4DST
 - Quick Conception of Paper
 
-### [Meeting-0413](https://github.com/Bili-Sakura/GPT4DST/wiki/Meeting-0413-web)
+### [Meeting-0414](https://github.com/Bili-Sakura/GPT4DST/wiki/Meeting-0414-web)
 
 - A Game Playing Agent on `Craft`: SPRING
 - Quick Conception of Paper
