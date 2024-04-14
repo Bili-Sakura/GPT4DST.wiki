@@ -39,7 +39,7 @@ INTRODUCTION
 RELATED WORK
 
 DATA COLLECTION AND CURATION
-> see [dst_data_generation/README.md](../../src/dst_data_generation/README.md)
+> see [dst_data_generation/README.md](https://github.com/Bili-Sakura/GPT4DST/blob/main/src/dst_data_generation/README.md)
 
 LLM DOMAIN SPECIFIED USING RAG
 

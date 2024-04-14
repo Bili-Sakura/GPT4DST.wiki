@@ -152,55 +152,55 @@ Pretraining on noisy, internet-scale datasets has been heavily studied as a tech
 ## Video PreTraining (VPT): Learning to Act by Watching Unlabeled Online Videos (OpenAI, NeurIPS2022)
 <!-- ![Figure2(main)](https://github.com/Bili-Sakura/GPT4DST/raw/main/assets/VPT/Figure2.png) -->
 <!-- ![Figure2(dev)](https://github.com/Bili-Sakura/GPT4DST/raw/dev/assets/VPT/Figure2.png) -->
-![Figure2(md)](https://raw.githubusercontent.com/wiki/Bili-Sakura/GPT4DST/assets/VPT/Figure2.png)
+![Figure2](https://raw.githubusercontent.com/wiki/Bili-Sakura/GPT4DST/assets/VPT/Figure2.png)
 
 ---
 
 ## Video PreTraining (VPT): Learning to Act by Watching Unlabeled Online Videos (OpenAI, NeurIPS2022)
 <!-- ![Figure6(main)](https://github.com/Bili-Sakura/GPT4DST/raw/main/assets/VPT/Figure6.png) -->
 <!-- ![Figure6(dev)](https://github.com/Bili-Sakura/GPT4DST/raw/dev/assets/VPT/Figure6.png) -->
-![Figure6(md)](https://raw.githubusercontent.com/wiki/Bili-Sakura/GPT4DST/assets/VPT/Figure6.png)
+![Figure6](https://raw.githubusercontent.com/wiki/Bili-Sakura/GPT4DST/assets/VPT/Figure6.png)
 
 ---
 
 <!-- ![Arxiv(main)](https://github.com/Bili-Sakura/GPT4DST/raw/main/assets/Ghost_in_the_ Minecraft/Arxiv.png) -->
 <!-- ![Arxiv(dev)](https://github.com/Bili-Sakura/GPT4DST/raw/dev/assets/Ghost_in_the_ Minecraft/Arxiv.png) -->
-![Arxiv(md)](https://raw.githubusercontent.com/wiki/Bili-Sakura/GPT4DST/assets/Ghost_in_the_Minecraft/Arxiv.png)
+![Arxiv](https://raw.githubusercontent.com/wiki/Bili-Sakura/GPT4DST/assets/Ghost_in_the_Minecraft/Arxiv.png)
 
 ---
 
 ## Ghost in the Minecraft: Generally Capable Agents for Open-World Environments via Large Language Models with Text-based Knowledge and Memory （THU，Arxiv2023）
 <!-- ![Figure1(main)](https://github.com/Bili-Sakura/GPT4DST/raw/main/assets/Ghost_in_the_ Minecraft/Figure1.png) -->
 <!-- ![Figure1(dev)](https://github.com/Bili-Sakura/GPT4DST/raw/dev/assets/Ghost_in_the_ Minecraft/Figure1.png) -->
-![Figure1(md)](https://raw.githubusercontent.com/wiki/Bili-Sakura/GPT4DST/assets/Ghost_in_the_Minecraft/Figure1.png)
+![Figure1](https://raw.githubusercontent.com/wiki/Bili-Sakura/GPT4DST/assets/Ghost_in_the_Minecraft/Figure1.png)
 
 ---
 
 ## Ghost in the Minecraft: Generally Capable Agents for Open-World Environments via Large Language Models with Text-based Knowledge and Memory （THU，Arxiv2023）
 <!-- ![Figure2(main)](https://github.com/Bili-Sakura/GPT4DST/raw/main/assets/Ghost_in_the_ Minecraft/Figure2.png) -->
 <!-- ![Figure2(dev)](https://github.com/Bili-Sakura/GPT4DST/raw/dev/assets/Ghost_in_the_ Minecraft/Figure2.png) -->
-![Figure2(md)](https://raw.githubusercontent.com/wiki/Bili-Sakura/GPT4DST/assets/Ghost_in_the_Minecraft/Figure2.png)
+![Figure2](https://raw.githubusercontent.com/wiki/Bili-Sakura/GPT4DST/assets/Ghost_in_the_Minecraft/Figure2.png)
 
 ---
 
 ## Ghost in the Minecraft: Generally Capable Agents for Open-World Environments via Large Language Models with Text-based Knowledge and Memory （THU，Arxiv2023）
 <!-- ![Figure3(main)](https://github.com/Bili-Sakura/GPT4DST/raw/main/assets/Ghost_in_the_ Minecraft/Figure3.png) -->
 <!-- ![Figure3(dev)](https://github.com/Bili-Sakura/GPT4DST/raw/dev/assets/Ghost_in_the_ Minecraft/Figure3.png) -->
-![Figure3(md)](https://raw.githubusercontent.com/wiki/Bili-Sakura/GPT4DST/assets/Ghost_in_the_Minecraft/Figure3.png)
+![Figure3](https://raw.githubusercontent.com/wiki/Bili-Sakura/GPT4DST/assets/Ghost_in_the_Minecraft/Figure3.png)
 
 ---
 
 ## STEVE-1: A Generative Model for Text-to-Behavior in Minecraft (NeurIPS2023)
 <!-- ![Arxiv(main)](https://github.com/Bili-Sakura/GPT4DST/raw/main/assets/STEVE-1/Arxiv.png) -->
 <!-- ![Arxiv(dev)](https://github.com/Bili-Sakura/GPT4DST/raw/dev/assets/STEVE-1/Arxiv.png) -->
-![Arxiv(md)](https://raw.githubusercontent.com/wiki/Bili-Sakura/GPT4DST/assets/STEVE-1/Arxiv.png)
+![Arxiv](https://raw.githubusercontent.com/wiki/Bili-Sakura/GPT4DST/assets/STEVE-1/Arxiv.png)
 
 ---
 
 ## Auto MC-Reward: Automated Dense Reward Design with Large Language Models for Minecraft (CUHK，CVPR2024)
 <!-- ![Arxiv(main)](https://github.com/Bili-Sakura/GPT4DST/raw/main/assets/Auto_MC-Reward/Arxiv.png) -->
 <!-- ![Arxiv(dev)](https://github.com/Bili-Sakura/GPT4DST/raw/dev/assets/Auto_MC-Reward/Arxiv.png) -->
-![Arxiv(md)](https://raw.githubusercontent.com/wiki/Bili-Sakura/GPT4DST/assets/Auto_MC-Reward/Arxiv.png)
+![Arxiv](https://raw.githubusercontent.com/wiki/Bili-Sakura/GPT4DST/assets/Auto_MC-Reward/Arxiv.png)
 
 ---
 
