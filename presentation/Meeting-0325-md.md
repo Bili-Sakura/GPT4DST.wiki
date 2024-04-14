@@ -37,7 +37,7 @@ marp: true
 
 ## [A Survey on Game Playing Agents](https://arxiv.org/abs/2403.10249)
 
-![A Survey on Game Playing Agents](https://github.com/Bili-Sakura/GPT4DST/raw/main/assets/A%20Survey%20on%20Game%20Playing%20Agents.png)
+![A Survey on Game Playing Agents](https://raw.githubusercontent.com/wiki/Bili-Sakura/GPT4DST/assets/A_Survey_on_Game_Playing_Agents/A%20Survey%20on%20Game%20Playing%20Agents.png)
 
 - Title: A Survey on Game Playing Agents and Large Models: Methods, Apllications, and Challenges(CAS, PKU;2024)
 - Journal: ~~arXiv~~
@@ -52,7 +52,7 @@ marp: true
 - **Aim:** Systematic review of LM usage in complex games
 - **Objective:** Clear understanding and interest in impactful research
 
-![Diagram](https://github.com/Bili-Sakura/GPT4DST/raw/main/assets/Survey_Diagram.png){ width=50% }
+![Diagram](https://raw.githubusercontent.com/wiki/Bili-Sakura/GPT4DST/assets/A_Survey_on_Game_Playing_Agents/Survey_Diagram.png){ width=50% }
 
 ---
 
@@ -62,7 +62,7 @@ marp: true
 - **Application:** Games like Minecraft for dynamic environment handling
 - **AGI Research:** Digital games as benchmarks for advanced reasoning
 
-![Timeline](https://github.com/Bili-Sakura/GPT4DST/raw/main/assets/Survey_timeline.png)
+![Timeline](hhttps://raw.githubusercontent.com/wiki/Bili-Sakura/GPT4DST/assets/A_Survey_on_Game_Playing_Agents/Survey_timeline.png)
 
 MC Video Demo： <https://mindagent.github.io/> | <https://github.com/CraftJarvis/MC-Planner>
 
@@ -117,19 +117,19 @@ MC Video Demo： <https://mindagent.github.io/> | <https://github.com/CraftJarvi
 
 ## Case Study of GPT4DST: Guidance for Task Recognition
 
-![Residentials_Map](https://github.com/Bili-Sakura/GPT4DST/raw/main/assets/Residentials_Map.png)
+![Residentials_Map](https://raw.githubusercontent.com/wiki/Bili-Sakura/GPT4DST/assets/DST/Residentials_Map.png)
 
 ---
 
 ## Residential in Game
 
-![Residential_Game](https://github.com/Bili-Sakura/GPT4DST/raw/main/assets/Residential_Game.png)
+![Residential_Game](https://raw.githubusercontent.com/wiki/Bili-Sakura/GPT4DST/assets/DST/Residential_Game.png)
 
 ---
 
 ## Guidance (Real-Time Teaching)
 
-![Residential_Features](https://github.com/Bili-Sakura/GPT4DST/raw/main/assets/Residential_Features.png)
+![Residential_Features](https://raw.githubusercontent.com/wiki/Bili-Sakura/GPT4DST/assets/DST/Residential_Features.png)
 
 ---
 
