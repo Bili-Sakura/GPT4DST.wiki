@@ -202,6 +202,9 @@ Pretraining on noisy, internet-scale datasets has been heavily studied as a tech
 <!-- ![Arxiv(dev)](https://github.com/Bili-Sakura/GPT4DST/raw/dev/assets/Auto_MC-Reward/Arxiv.png) -->
 ![Arxiv](https://raw.githubusercontent.com/wiki/Bili-Sakura/GPT4DST/assets/Auto_MC-Reward/Arxiv.png)
 
+<img src="../assets/Auto_MC-Reward/Arxiv.png" alt="">
+<img src="https://raw.githubusercontent.com/wiki/Bili-Sakura/GPT4DST/assets/Auto_MC-Reward/Arxiv.png" alt="">
+
 ---
 
 ## References
