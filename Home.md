@@ -1,6 +1,6 @@
 # Welcome to the GPT4DST wiki
 
-## Presentationsgithubwiki/presentation/Meeting-0413-local.md
+## Presentations
 
 ### [Meeting-0325](https://github.com/Bili-Sakura/GPT4DST/wiki/Meeting-0325-md)
 
