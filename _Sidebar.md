@@ -9,17 +9,21 @@ A Survey on Game Playing Agents
 ### [0331](https://github.com/Bili-Sakura/GPT4DST/wiki/Meeting-0331-md)
 
 Quick Architecture of GPT4DST
+
 Report on DST Knowledge Dataset Pipeline
 
 ### [0406](https://github.com/Bili-Sakura/GPT4DST/wiki/Meeting-0406-md)
 
 Project Architecture of GPT4DST
+
 Quick Conception of Paper
 
 ### [0413](https://github.com/Bili-Sakura/GPT4DST/wiki/Meeting-0413-web)
 
 A Game Playing Agent on Craft: SPRING
+
 Quick Conception of Paper
+
 A Survey of MC-Agent
 
 ## Appendix
