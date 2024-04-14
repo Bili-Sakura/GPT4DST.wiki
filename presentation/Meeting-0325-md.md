@@ -41,7 +41,7 @@ marp: true
 
 - Title: A Survey on Game Playing Agents and Large Models: Methods, Apllications, and Challenges(CAS, PKU;2024)
 - Journal: ~~arXiv~~
-- GitHub: https://github.com/BAAI-Agents/GPA-LM
+- GitHub: <https://github.com/BAAI-Agents/GPA-LM>
 
 ---
 
@@ -64,7 +64,7 @@ marp: true
 
 ![Timeline](https://github.com/Bili-Sakura/GPT4DST/raw/main/assets/Survey_timeline.png)
 
-MC Video Demo： https://mindagent.github.io/ | https://github.com/CraftJarvis/MC-Planner
+MC Video Demo： <https://mindagent.github.io/> | <https://github.com/CraftJarvis/MC-Planner>
 
 ---
 
@@ -72,7 +72,7 @@ MC Video Demo： https://mindagent.github.io/ | https://github.com/CraftJarvis/M
 
 - **Semantics**
   - Basic text:  simple user ideas or descriptions and basic game state variables and dialogues
-  - Structured/role-based: character, story, role-related information and skills 
+  - Structured/role-based: character, story, role-related information and skills
   - Environmental/context-specific: detailed game descriptors and contextual information and natural language instructions for tasks
   - Advanced multi-modal inputs: visual, audible, and textual data for decision-making and the combination of dialogue, game state, and scripts for richer interaction
 - ~~Vision: VPT~~
@@ -128,7 +128,6 @@ MC Video Demo： https://mindagent.github.io/ | https://github.com/CraftJarvis/M
 ---
 
 ## Guidance (Real-Time Teaching)
-
 
 ![Residential_Features](https://github.com/Bili-Sakura/GPT4DST/raw/main/assets/Residential_Features.png)
 

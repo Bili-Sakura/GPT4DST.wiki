@@ -4,7 +4,7 @@ marp: true
 
 # GPT4DST: Interact with AI Pro-Gamer in Don't Starve Together
 
-![logo](.https://github.com/Bili-Sakura/GPT4DST/raw/main/assets/logo_1.jpg)
+![logo](https://github.com/Bili-Sakura/GPT4DST/raw/main/assets/logo_1.jpg)
 
 ---
 
