@@ -13,13 +13,13 @@ marp: true
 
 > GitHub: <https://github.com/holmeswww/spring>
 
-![SPRING: Studying the Paper and Reasoning to Play Games](https://github.com/Bili-Sakura/GPT4DST/raw/main/assets/SPRING/Arvix.png)
+![SPRING: Studying the Paper and Reasoning to Play Games](https://raw.githubusercontent.com/wiki/Bili-Sakura/GPT4DST/assets/SPRING/Arvix.png)
 
 ---
 
 ## Overview of `SPRING`
 
-![Overview](https://github.com/Bili-Sakura/GPT4DST/raw/main/assets/SPRING/Figure1.png)
+![Overview](https://raw.githubusercontent.com/wiki/Bili-Sakura/GPT4DST/assets/SPRING/Figure1.png)
 
 ---
 
@@ -63,25 +63,25 @@ Open-world survival games: Minecraft ([Fan et al., 2022](https://arxiv.org/abs/2
 
 ### Studying the paper: Context from LATEX source
 
-![Figure2](https://github.com/Bili-Sakura/GPT4DST/raw/main/assets/SPRING/Figure2.png)
+![Figure2](https://raw.githubusercontent.com/wiki/Bili-Sakura/GPT4DST/assets/SPRING/Figure2.png)
 
 ---
 
 ## Method: Reasoning
 
-![Figure3](https://github.com/Bili-Sakura/GPT4DST/raw/main/assets/SPRING/Figure3.png)
+![Figure3](https://raw.githubusercontent.com/wiki/Bili-Sakura/GPT4DST/assets/SPRING/Figure3.png)
 
 ---
 
 ## Results and Evaluation: RL Baseline
 
-![Table2](https://github.com/Bili-Sakura/GPT4DST/raw/main/assets/SPRING/Table2.png)
+![Table2](https://raw.githubusercontent.com/wiki/Bili-Sakura/GPT4DST/assets/SPRING/Table2.png)
 
 ---
 
 ## Results and Evaluation: Overall Results
 
-![Figure4](https://github.com/Bili-Sakura/GPT4DST/raw/main/assets/SPRING/Figure4.png)
+![Figure4](https://raw.githubusercontent.com/wiki/Bili-Sakura/GPT4DST/assets/SPRING/Figure4.png)
 
 ---
 
@@ -150,60 +150,49 @@ Pretraining on noisy, internet-scale datasets has been heavily studied as a tech
 ---
 
 ## Video PreTraining (VPT): Learning to Act by Watching Unlabeled Online Videos (OpenAI, NeurIPS2022)
-<!-- ![Figure2(main)](https://github.com/Bili-Sakura/GPT4DST/raw/main/assets/VPT/Figure2.png) -->
-<!-- ![Figure2(dev)](https://github.com/Bili-Sakura/GPT4DST/raw/dev/assets/VPT/Figure2.png) -->
+
 ![Figure2](https://raw.githubusercontent.com/wiki/Bili-Sakura/GPT4DST/assets/VPT/Figure2.png)
 
 ---
 
 ## Video PreTraining (VPT): Learning to Act by Watching Unlabeled Online Videos (OpenAI, NeurIPS2022)
-<!-- ![Figure6(main)](https://github.com/Bili-Sakura/GPT4DST/raw/main/assets/VPT/Figure6.png) -->
-<!-- ![Figure6(dev)](https://github.com/Bili-Sakura/GPT4DST/raw/dev/assets/VPT/Figure6.png) -->
+
 ![Figure6](https://raw.githubusercontent.com/wiki/Bili-Sakura/GPT4DST/assets/VPT/Figure6.png)
 
 ---
 
-<!-- ![Arxiv(main)](https://github.com/Bili-Sakura/GPT4DST/raw/main/assets/Ghost_in_the_ Minecraft/Arxiv.png) -->
-<!-- ![Arxiv(dev)](https://github.com/Bili-Sakura/GPT4DST/raw/dev/assets/Ghost_in_the_ Minecraft/Arxiv.png) -->
 ![Arxiv](https://raw.githubusercontent.com/wiki/Bili-Sakura/GPT4DST/assets/Ghost_in_the_Minecraft/Arxiv.png)
 
 ---
 
 ## Ghost in the Minecraft: Generally Capable Agents for Open-World Environments via Large Language Models with Text-based Knowledge and Memory （THU，Arxiv2023）
-<!-- ![Figure1(main)](https://github.com/Bili-Sakura/GPT4DST/raw/main/assets/Ghost_in_the_ Minecraft/Figure1.png) -->
-<!-- ![Figure1(dev)](https://github.com/Bili-Sakura/GPT4DST/raw/dev/assets/Ghost_in_the_ Minecraft/Figure1.png) -->
+
 ![Figure1](https://raw.githubusercontent.com/wiki/Bili-Sakura/GPT4DST/assets/Ghost_in_the_Minecraft/Figure1.png)
 
 ---
 
 ## Ghost in the Minecraft: Generally Capable Agents for Open-World Environments via Large Language Models with Text-based Knowledge and Memory （THU，Arxiv2023）
-<!-- ![Figure2(main)](https://github.com/Bili-Sakura/GPT4DST/raw/main/assets/Ghost_in_the_ Minecraft/Figure2.png) -->
-<!-- ![Figure2(dev)](https://github.com/Bili-Sakura/GPT4DST/raw/dev/assets/Ghost_in_the_ Minecraft/Figure2.png) -->
+
 ![Figure2](https://raw.githubusercontent.com/wiki/Bili-Sakura/GPT4DST/assets/Ghost_in_the_Minecraft/Figure2.png)
 
 ---
 
 ## Ghost in the Minecraft: Generally Capable Agents for Open-World Environments via Large Language Models with Text-based Knowledge and Memory （THU，Arxiv2023）
-<!-- ![Figure3(main)](https://github.com/Bili-Sakura/GPT4DST/raw/main/assets/Ghost_in_the_ Minecraft/Figure3.png) -->
-<!-- ![Figure3(dev)](https://github.com/Bili-Sakura/GPT4DST/raw/dev/assets/Ghost_in_the_ Minecraft/Figure3.png) -->
+
 ![Figure3](https://raw.githubusercontent.com/wiki/Bili-Sakura/GPT4DST/assets/Ghost_in_the_Minecraft/Figure3.png)
 
 ---
 
 ## STEVE-1: A Generative Model for Text-to-Behavior in Minecraft (NeurIPS2023)
-<!-- ![Arxiv(main)](https://github.com/Bili-Sakura/GPT4DST/raw/main/assets/STEVE-1/Arxiv.png) -->
-<!-- ![Arxiv(dev)](https://github.com/Bili-Sakura/GPT4DST/raw/dev/assets/STEVE-1/Arxiv.png) -->
+
 ![Arxiv](https://raw.githubusercontent.com/wiki/Bili-Sakura/GPT4DST/assets/STEVE-1/Arxiv.png)
 
 ---
 
 ## Auto MC-Reward: Automated Dense Reward Design with Large Language Models for Minecraft (CUHK，CVPR2024)
-<!-- ![Arxiv(main)](https://github.com/Bili-Sakura/GPT4DST/raw/main/assets/Auto_MC-Reward/Arxiv.png) -->
-<!-- ![Arxiv(dev)](https://github.com/Bili-Sakura/GPT4DST/raw/dev/assets/Auto_MC-Reward/Arxiv.png) -->
-![Arxiv](https://raw.githubusercontent.com/wiki/Bili-Sakura/GPT4DST/assets/Auto_MC-Reward/Arxiv.png)
 
-<img src="../assets/Auto_MC-Reward/Arxiv.png" alt="">
-<img src="https://raw.githubusercontent.com/wiki/Bili-Sakura/GPT4DST/assets/Auto_MC-Reward/Arxiv.png" alt="">
+![Arxiv](https://raw.githubusercontent.com/wiki/Bili-Sakura/GPT4DST/assets/Auto_MC-Reward/Arxiv.png)
+<!-- ![](../assets/Auto_MC-Reward/Arxiv.png) -->
 
 ---
 
