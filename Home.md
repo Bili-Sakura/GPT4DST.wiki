@@ -22,6 +22,8 @@
 - Quick Conception of Paper
 - A Survey of MC-Agent
 
+### [Meeting-0518](./Meeting0518)
+
 ## Appendix
 
 - [Collaboration Manual](https://github.com/Bili-Sakura/GPT4DST/wiki/Collaboration_Manual) | [项目协作手册](https://github.com/Bili-Sakura/GPT4DST/wiki/项目协作手册)
