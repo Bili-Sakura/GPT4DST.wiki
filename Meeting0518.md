@@ -94,7 +94,7 @@ Text games (Côté et al., 2018; Küttler et al.,2020; Zhong et al., 2019; Hanji
 - a benchmark named `SmartPlay` is introduced, including Two-armed Bandits, Rock Paper Scissors, Messenger, Crafter, and Minecraft
 - `SmartPlay` evaluates basic abilities and noval abilities
   - instruction following and in-context reasoning
-  - planning, understanding of randomness, 2D/3D spatial reasonging and error handling
+  - planning, understanding of randomness, 2D/3D spatial reasoning and error handling
 
 ### Methodology and Experiments
 
